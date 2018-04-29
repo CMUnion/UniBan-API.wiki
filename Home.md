@@ -1,9 +1,11 @@
 # Welcome to the UniBan-API wiki! 欢迎查阅UniBan-API文档！
 The wiki will serve in both English and Chinese. We will try our best to improve readability of this wiki, some information may only be available in Chinese.
+
 此文档会同时以中文及英文展示。我们会尽可能地提高此wiki的可读性，某些内容仅会以中文形式展示。
 
 # What it does? 这个API能做什么？
 This is the API that used by UniBan and UniBan-Website. The API in charge with accepting and querying player ban informations from Minecraft servers as well as server authentication etc.
+
 此API被用于UniBan和UniBan网站，并负责接受来自Minecraft服务器的玩家封禁请求和查询，以及服务器验证等信息。
 
 # List of Contents 目录
