@@ -9,7 +9,7 @@ This is the API that used by UniBan and UniBan-Website. The API in charge with a
 此API被用于UniBan和UniBan网站，并负责接受来自Minecraft服务器的玩家封禁请求和查询，以及服务器验证等信息。
 
 # Table of Contents 目录
-1. [[Overview 概览|Overview]]
+1. [[Home and Overview 首页和概览|Home]]
 1. [[Authentication and Encryption 认证及加密|Authentication]]
 1. [[General HTTP Headers 一般请求头部|Headers]]
 1. [[Returns and Errors 响应及错误|Returns]]
