@@ -1,5 +1,5 @@
 ## Interface `Authentication/getAccessToken` 接口
-获取AccessToken
+Obtain AccessToken 获取AccessToken
 ### Description 说明
 General API queries (ban,unban,check etc) require `AccessToken`, instead of the secret key, for authorization. This make sure you `key` is always safe. The API returns an `AccessToken` with limited validity.  
 一般的请求（比如ban、unban、check）需要AccessToken，而不是key，进行认证。此举能基本保证你的`key`安全。请求后API会返回一个具有一定有效期的`AccessToken`。
