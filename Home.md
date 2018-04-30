@@ -42,8 +42,8 @@ Content-Length: <length of content>
 Authorization: UniBan <AccessToken>
 
 {
-  "server_name": "<server_name>",
   "server_uuid": "<server_uuid>",
+  "server_name": "<server_name>",
   "server_type": "Bukkit/BungeeCord",
   "locale": "en_US",
   "ban_list": [
@@ -52,17 +52,17 @@ Authorization: UniBan <AccessToken>
       "uuid": "<player_uuid>",
       "ip": "<player_ip>",
       "reason": "<reason>",
-      "duration": "<time_in_second>",
-      "limited_on": "<server_uuid>",
-      "sign": "<hmac_sha1(sha1(player_name+player_uuid+reason+duration+AccessToken),SecretKey)>"
+      "duration": "<time_in_seconds>",
+      "limited_on": "<limited_server_uuid>",
+      "sign": "hmac_sha1(sha1(<player_name>+<player_uuid>+<reason>+<duration>+<AccessToken>),<key>)"
     },
     {
       "display_name": "<player_name>",
       "uuid": "<player_uuid>",
       "ip": "<player_ip>",
       "reason": "<reason>",
-      "duration": "<time_in_second>",
-      "sign": "<hmac_sha1(sha1(player_name+player_uuid+reason+duration+AccessToken),SecretKey)>"
+      "duration": "<time_in_seconds>",
+      "sign": "hmac_sha1(sha1(<player_name>+<player_uuid>+<reason>+<duration>+<AccessToken>),<key>)"
     }
   ]
 }
