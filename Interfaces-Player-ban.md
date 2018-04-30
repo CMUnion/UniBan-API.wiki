@@ -39,11 +39,11 @@ Authorization: UniBan <AccessToken>
 |variables|Required 必填？|Descreption 说明|
 |--|--|--|
 |AccessToken|YES|The [AccessToken](Interfaces-Authentication-getAccessToken).<br>从API获取的[AccessToken](Interfaces-Authentication-getAccessToken)。|
-|display_name||The display name of the player that you want to ban.<br>被封禁的玩家名字。|
+|display_name||!Must be encrypted with Base64! The display name of the player that you want to ban, in Base64 format.<br>！必须使用Base64加密！被封禁的玩家名字。|
 |player_uuid|YES|The uuid of the player that you want to ban.<br>被封禁的玩家UUID。|
 |player_ip|YES|The IP address of the player.<br>被封禁的玩家IP地址。|
 |player_type|YES|Indicate whether if the player is `0` for Premium or `1` for Offline.<br>玩家类型是`0`正版还是`1`离线。|
-|reason|YES|Ban for what reason.<br>封禁理由。|
+|reason|YES|!Must be encrypted with Base64! Ban for what reason.<br>！必须使用Base64加密！封禁理由。|
 |time_in_second||Duration of time in seconds.<br>封禁时长。|
 |this_server_only||`true` or `false` should this player get ban only on this server only? default is `false` so this player will get ban across all of you other servers.<br>这个玩家是否仅被这个服务器封禁？默认是`false`即这个玩家会在你的其它服务器同时封禁。|
 ### Returns 返回
