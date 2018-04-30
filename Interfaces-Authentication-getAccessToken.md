@@ -6,16 +6,8 @@ General API queries (ban,unban,check etc) require `AccessToken`, instead of the 
 ### Query 请求
 MUST BE **HTTPS**! 必须使用**HTTPS** ！
 ```
-POST /UniBan/v1/Authentication/getAccessToken HTTP/1.1
+GET /v1/Authentication/accessToken?encrypted_key=sha1(substr(<key>,0,32))+substr(<key>,32,32)&server_uuid=<server_uuid>&server_name=<server_name> HTTP/1.1
 Host: api.uniban.net
-Content-Type: application/json
-Content-Length: <length of content>
-
-{
-  "encrypted_key": "sha1(substr(<key>,0,32))+substr(<key>,32,32)",
-  "server_uuid": "<server_uuid>",
-  "server_name": "<server_name>"
-}
 ```
 ### Variables 参数说明
 |variables|Required 必填？|Descreption 说明|
@@ -37,5 +29,6 @@ Content-Length: <length of content>
 ### Errors 错误
 |code|Description 说明|
 |--|--|
-|401|Authentication Failed. Invalid key.<br>认证失败，无效的key。|
+|400|Bad request. Missing value(s).<br>缺少信息|
+|403|Authentication Failed. Invalid key.<br>认证失败，无效的key。|
 |498|Expired key. You should go to the UniBan website to regenerate your key<br>失效的key。你应该去UniBan官网重新生成key|
