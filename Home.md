@@ -8,27 +8,29 @@ This is the API that used by UniBan and UniBan-Website. The API in charge with a
 
 此API被用于UniBan和UniBan网站，并负责接受来自Minecraft服务器的玩家封禁请求和查询，以及服务器验证等信息。
 
-# List of Contents 目录
-1. Overview 概览
-1. Authentication and Encryption 验证及加密
-1. General HTTP Headers 一般请求头部
-1. Returns and Errors 响应及错误
-1. Interfaces 接口
-    1. Player 玩家
-        1. ban 封禁
-        1. unban 解禁
-        1. check 检查
-        1. check_bulk 批量检查
-        1. list 列出
-        1. count 统计
-    1. CrossServer 跨服务器
-        1. pull 导入
-        1. push 推送
-        1. exempt 豁免
-    1. Statistic 统计
-        1. quota 用量
-        1. history 历史记录
-1. Ban level 封禁等级
+# Table of Contents 目录
+1. [[Overview 概览|Overview]]
+1. [[Authentication and Encryption 认证及加密|Authentication]]
+1. [[General HTTP Headers 一般请求头部|Headers]]
+1. [[Returns and Errors 响应及错误|Returns]]
+1. [[Interfaces 接口|Interfaces]]
+    1. [[Authentication 认证|Interfaces-Authentication]]
+        1. [[getAccessToken 获取AccessToken|Interfaces-Authentication-getAccessToken]]
+    1. [[Player 玩家|Interfaces-Player]]
+        1. [[ban 封禁|Interfaces-Player-ban]]
+        1. [[unban 解禁|Interfaces-Player-unban]]
+        1. [[check 检查|Interfaces-Player-check]]
+        1. [[bulkCheck 批量检查|Interfaces-Player-bulkCheck]]
+        1. [[list 列出|Interfaces-Player-list]]
+        1. [[count 统计|Interfaces-Player-count]]
+    1. [[CrossServer 跨服务器|Interfaces-CrossServer]]
+        1. [[pull 导入|Interfaces-CrossServer-pull]]
+        1. [[push 推送|Interfaces-CrossServer-push]]
+        1. [[exempt 豁免|Interfaces-CrossServer-exempt]]
+    1. [[Statistic 统计|Interfaces-Statistic]]
+        1. [[quota 用量|Interfaces-Statisticquota]]
+        1. [[history 历史记录|Interfaces-Statistic-history]]
+1. [[Levels of Ban 封禁等级|Levels_of_Ban]]
 
 # Example 示例
 Submit a ban (list) 提交封禁（列表）
