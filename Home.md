@@ -35,7 +35,7 @@ This is the API that used by UniBan and UniBan-Website. The API in charge with a
 # Example 示例
 Submit a ban (list) 提交封禁（列表）
 ```
-POST /UniBan/v1/Player/ban HTTP/1.1
+POST /v1/Player/ban HTTP/1.1
 Host: api.uniban.net
 Content-Type: application/json
 Content-Length: <length of content>
