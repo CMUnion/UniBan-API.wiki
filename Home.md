@@ -78,21 +78,5 @@ Server: xxx
 
 {
   "status": "OK/Failed",
-  "error_code": 200,
-  "players": [
-    {
-      "display_name": "<player_name>",
-      "uuid": "<player_uuid>",
-      "ip": "<player_ip>",
-      "status": "success"
-    },
-    {
-      "display_name": "<player_name>",
-      "uuid": "<player_uuid>",
-      "ip": "<player_ip>",
-      "status": "failed",
-      "failed_reason": "not a valid player etc"
-    }
-  ]
-}
+  "status_code": 200
 ```
