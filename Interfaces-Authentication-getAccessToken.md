@@ -6,8 +6,16 @@ General API queries (ban,unban,check etc) require `AccessToken`, instead of the 
 ### Query 请求
 MUST BE **HTTPS**! 必须使用**HTTPS** ！
 ```
-GET /v1/Authentication/accessToken?encrypted_key=sha1(substr(<key>,0,32))+substr(<key>,32,32)&server_uuid=<server_uuid>&server_name=<server_name> HTTP/1.1
+POST /v1/Authentication/getAccessToken HTTP/1.1
 Host: api.uniban.net
+Content-Type: application/json
+Content-Length: <length of content>
+
+{
+  "encrypted_key": "sha1(substr(<key>,0,32))+substr(<key>,32,32)",
+  "server_uuid": "<server_uuid>",
+  "server_name": "<server_name>"
+}
 ```
 ### Variables 参数说明
 |variables|Required 必填？|Descreption 说明|
