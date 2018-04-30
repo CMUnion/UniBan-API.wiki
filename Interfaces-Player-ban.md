@@ -14,7 +14,7 @@ Authorization: UniBan <AccessToken>
 {
   "ban_list": [
     {
-      "display_name": "<player_name>",
+      "display_name": "<display_name>",
       "uuid": "<player_uuid>",
       "type": "<player_type>",
       "ip": "<player_ip>",
@@ -24,7 +24,7 @@ Authorization: UniBan <AccessToken>
       "sign": "hmac_sha1(sha1(<player_name>+<player_uuid>+<reason>+<duration>+<AccessToken>),<key>)"
     },
     {
-      "display_name": "<player_name>",
+      "display_name": "<display_name>",
       "uuid": "<player_uuid>",
       "type": "<player_type>",
       "ip": "<player_ip>",
@@ -39,7 +39,7 @@ Authorization: UniBan <AccessToken>
 |variables|Required 必填？|Descreption 说明|
 |--|--|--|
 |AccessToken|YES|The [AccessToken](Interfaces-Authentication-getAccessToken).<br>从API获取的[AccessToken](Interfaces-Authentication-getAccessToken)。|
-|player_name||The display name of the player that you want to ban.<br>被封禁的玩家名字。|
+|display_name||The display name of the player that you want to ban.<br>被封禁的玩家名字。|
 |player_uuid|YES|The uuid of the player that you want to ban.<br>被封禁的玩家UUID。|
 |player_ip|YES|The IP address of the player.<br>被封禁的玩家IP地址。|
 |player_type|YES|Indicate whether if the player is `0` for Premium or `1` for Offline.<br>玩家类型是`0`正版还是`1`离线。|
