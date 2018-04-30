@@ -1,5 +1,5 @@
 ## Interface `Player/ban` 接口
-Submit player ban (list). 提交玩家封建（列表）
+Submit player ban (list). 提交玩家封禁（列表）
 ### Description 说明
 #TODO
 ### Query 请求
