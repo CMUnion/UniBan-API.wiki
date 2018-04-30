@@ -73,5 +73,4 @@ Server: xxx
 |402|Quota exceeded.<br>超出提交容量。|
 |403|Format error. `sign` might be wrong.<br>格式错误，`sign`和提交内容不匹配。|
 |429|You have submitted too many ban requests in a short period of time.<br>超出提交限制，或段时间内提交过多封禁请求。|
-|498|Expired key. You should go to the UniBan website to regenerate your key<br>失效的key。你应该去UniBan官网重新生成key|
 |500|Overloaded API.<br>API超载。|
