@@ -30,7 +30,7 @@ This is the API that used by UniBan and UniBan-Website. The API in charge with a
     1. [[Statistic 统计|Interfaces-Statistic]]
         1. [[quota 用量|Interfaces-Statisticquota]]
         1. [[history 历史记录|Interfaces-Statistic-history]]
-1. [[Levels of Ban 封禁等级|Levels_of_Ban]]
+1. [[Player Credit 玩家信誉|credit]]
 
 # Example 示例
 Submit a ban (list) 提交封禁（列表）
