@@ -53,7 +53,7 @@ Server: xxx
       "uuid": "<uuid>",
       "type": "<player_type>",
       "ip_range": "<ip_range>",
-      "ban_level": 7,
+      "credit": 7,
       "reason_keywords": "<reason_keywords>,<reason_keywords>,<reason_keywords>..."
     },
     {
@@ -61,7 +61,7 @@ Server: xxx
       "uuid": "<uuid>",
       "type": "<player_type>",
       "ip_range": "<ip_range>",
-      "ban_level": 5,
+      "credit": 5,
       "reason_keywords": "<reason_keywords>,<reason_keywords>..."
     }
   ]
@@ -75,7 +75,7 @@ Server: xxx
 |uuid|The uuid of the player that you want to ban.<br>被封禁的玩家UUID。|
 |player_type|Indicate whether if the player is `0` for Premium or `1` for Offline.<br>玩家类型是`0`正版还是`1`离线。|
 |ip_range|The IP range where the player get banned.<br>被封禁的玩家IP所在地址段。|
-|ban_level|[Levels of Ban](Levels_of_Ban) range from 0-10.<br>[Levels of Ban](封禁等级)，0-10。|
+|credit|[Player credit](PlayerCredit) range from 0-10.<br>[Player credit](玩家信誉)，0-10。|
 |reason_keywords|The keywords of reasons of banned. Each one is encrypted with Base64. You need to decrypted those before display.<br>封禁的理由的关键词。每一个关键词都用Base64加密过，需要解密才会显示。|
 ### Errors 错误
 |status_code|Description 说明|
