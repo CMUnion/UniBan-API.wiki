@@ -42,7 +42,7 @@ Content-Length: <length of content>
 Authorization: UniBan <AccessToken>
 
 {
-  "player": [
+  "players": [
     {
       "display_name": "<display_name>",
       "uuid": "<player_uuid>", //此处UUID使用全小写，在第9，14，19，24个字符是短横线的UUID。示例：f0e8b790-8539-45b0-a052-dc6b922208c5
