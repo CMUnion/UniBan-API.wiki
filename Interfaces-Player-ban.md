@@ -12,7 +12,7 @@ Content-Length: <length of content>
 Authorization: UniBan <AccessToken>
 
 {
-  "player": [
+  "players": [
     {
       "display_name": "<display_name>",
       "uuid": "<player_uuid>",
