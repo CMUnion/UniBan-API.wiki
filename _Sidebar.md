@@ -20,4 +20,4 @@
     1. [[Statistic 统计|Interfaces-Statistic]]
         1. [[quota 用量|Interfaces-Statisticquota]]
         1. [[history 历史记录|Interfaces-Statistic-history]]
-1. [[Levels of Ban 封禁等级|Levels_of_Ban]]
+1. [[Player Credit 玩家信誉|credit]]
