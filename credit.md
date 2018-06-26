@@ -23,6 +23,6 @@
 概率分布根据所有玩家的封禁率而生成。
 
 ## 取值范围
-![](https://latex.codecogs.com/gif.latex?Pb\in&nbsp;[0,100])
-![](https://latex.codecogs.com/gif.latex?Sc_i\in&nbsp;[0,100])
+![](https://latex.codecogs.com/gif.latex?Pb\in&nbsp;[0,100])  
+![](https://latex.codecogs.com/gif.latex?Sc_i\in&nbsp;[0,100])  
 ![](https://latex.codecogs.com/gif.latex?Pc\in&nbsp;[0,100])
